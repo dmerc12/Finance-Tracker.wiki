@@ -1,0 +1,29 @@
+# Personal Finance Tracker
+
+## Project Overview
+A web-based personal finance application that allows users to track spending across multiple accounts with secure authentication.
+
+## Problem Statement
+"I want to track and plan my spending across multiple bank accounts and credit cards."
+
+## Core Features
+- User authentication & authorization
+- Multiple financial account management
+- Transaction tracking with categorization
+- Basic spending insights
+
+## Technology Stack
+**Backend Options:** Spring Boot (Java) or Django (Python)
+**Frontend Options:** React or Angular (TypeScript)
+**Database:** PostgreSQL or MySQL
+**Authentication:** OAuth, JWT, or Session-based
+
+## Project Structure
+- [MVP Scope & Requirements](MVP-Scope-Requirements)
+- [User Stories](User-Stories)
+- [Technical Architecture](Technical-Architecture)
+- [API Documentation](API-Documentation)
+- [Development Setup](Development-Setup)
+
+## Team & Contact
+- Solo developer project for portfolio and personal use
