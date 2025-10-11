@@ -13,10 +13,10 @@ A web-based personal finance application that allows users to track spending acr
 - Basic spending insights
 
 ## Technology Stack
-**Backend Options:** Spring Boot (Java) or Django (Python)
-**Frontend Options:** React or Angular (TypeScript)
-**Database:** PostgreSQL or MySQL
-**Authentication:** OAuth, JWT, or Session-based
+- **Backend Options:** Spring Boot (Java) or Django (Python)
+- **Frontend Options:** React or Angular (TypeScript)
+- **Database:** PostgreSQL or MySQL
+- **Authentication:** OAuth, JWT, or Session-based
 
 ## Project Structure
 - [MVP Scope & Requirements](MVP-Scope-Requirements)
