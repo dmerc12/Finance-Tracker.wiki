@@ -19,7 +19,7 @@ A web-based personal finance application that allows users to track spending acr
 - **Authentication:** OAuth, JWT, or Session-based
 
 ## Project Structure
-- [MVP Scope & Requirements](MVP-Scope-Requirements)
+- [MVP Scope & Requirements](https://github.com/dmerc12/Finance-Tracker/wiki/MVP%E2%80%90Scope%E2%80%90Requirements)
 - [User Stories](User-Stories)
 - [Technical Architecture](Technical-Architecture)
 - [API Documentation](API-Documentation)
