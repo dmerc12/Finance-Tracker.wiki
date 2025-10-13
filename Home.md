@@ -23,7 +23,7 @@ A web-based personal finance application that allows users to track spending acr
 - [User Stories](https://github.com/dmerc12/Finance-Tracker/wiki/User%E2%80%90Stories)
 - [Technology Stack & Justification](https://github.com/dmerc12/Finance-Tracker/wiki/Technology%E2%80%90Stack%E2%80%90Justification)
 - [System Design & Architecture](https://github.com/dmerc12/Finance-Tracker/wiki/System%E2%80%90Architecture%E2%80%90ERD)
-- [API Documentation](API-Documentation)
+- [API Specification](https://github.com/dmerc12/Finance-Tracker/wiki/API%E2%80%90Specification)
 - [Development Setup](Development-Setup)
 
 ## Team & Contact
