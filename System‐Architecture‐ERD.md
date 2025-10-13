@@ -29,6 +29,7 @@ graph TB
 ```
 
 ### Application Layers
+
 ```mermaid
 flowchart TD
     subgraph Frontend["Frontend (React + TypeScript)"]
@@ -81,17 +82,115 @@ flowchart TD
 
 ### Database Schema
 
+```mermaid
+erDiagram
+    users {
+        bigint id PK
+        varchar email UK "NOT NULL"
+        varchar password_hash "NULL for OAuth"
+        varchar oauth_provider
+        varchar oauth_id
+        boolean enabled
+        timestamp created_at
+        timestamp updated_at
+    }
+
+    accounts {
+        bigint id PK
+        bigint user_id FK "NOT NULL"
+        varchar name "NOT NULL"
+        varchar type "NOT NULL"
+        decimal balance
+        timestamp created_at
+        timestamp updated_at
+    }
+
+    categories {
+        bigint id PK
+        varchar name "NOT NULL"
+        varchar type "NOT NULL"
+        timestamp created_at
+    }
+
+    transactions {
+        bigint id PK
+        bigint account_id FK "NOT NULL"
+        bigint category_id FK
+        decimal amount "NOT NULL"
+        text description
+        date transaction_date "NOT NULL"
+        varchar type "NOT NULL"
+        timestamp created_at
+        timestamp updated_at
+    }
+
+    users ||--o{ accounts : "has"
+    accounts ||--o{ transactions : "contains"
+    categories ||--o{ transactions : "categorizes"
+```
+
 ### Relationships Description
+
+```mermaid
+flowchart LR
+    U[Users] -->|1:N| A[Accounts]
+    A -->|1:N| T[Transactions]
+    C[Categories] -->|1:N| T
+```
 
 ## Data Flow
 
 ### Transaction Creation Flow
 
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant F as Frontend
+    participant A as Auth Service
+    participant TS as Transaction Service
+    participant DB as Database
+
+    U->>F: Create Transaction Form
+    F->>A: Validate JWT Token
+    A-->>F: Token Valid
+    F->>TS: POST /api/transactions
+    TS->>DB: Verify Account Ownership
+    DB-->>TS: Account Valid
+    TS->>DB: Insert Transaction
+    TS->>DB: Update Account Balance
+    DB-->>TS: Success
+    TS-->>F: Transaction Created
+    F-->>U: Show Success & Update UI
+```
+
 ### OAuth Authentication Flow
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant F as Frontend
+    participant B as Backend
+    participant G as Google OAuth
+    participant DB as Database
+
+    U->>F: Click "Login with Google"
+    F->>B: Initiate OAuth
+    B->>G: Redirect to Auth
+    U->>G: Authenticate & Consent
+    G->>B: OAuth Callback with Code
+    B->>G: Exchange Code for Token
+    G-->>B: User Profile + Access Token
+    B->>DB: Find/Create User
+    DB-->>B: User Data
+    B->>B: Generate JWT
+    B-->>F: JWT Token
+    F-->>U: Redirect to Dashboard
+```
 
 ## Key Decisions
 
 ### 1. Balance Creation Strategy
+
 ```mermaid
 graph LR
     A[Transaction Created] --> B[Calculate New Balance]
@@ -100,11 +199,13 @@ graph LR
 ```
 
 ### 2. Authentication Flexibility
-- Supports both OAuth hand email/password
+
+- Supports both OAuth and email/password
 - `password_hash` can be NULL for OAuth-only users
-- JWT Tokens for stateless authentication
+- JWT tokens for stateless authentication
 
 ### 3. Category System
+
 - Flat structure for MVP
 - Pre-defined categories ensure consistency
 - Database design allows for hierarchical expansion
@@ -112,6 +213,7 @@ graph LR
 ## Database Initialization
 
 ### Pre-defined Categories
+
 ```sql
 -- Income Categories
 INSERT INTO categories (name, type) VALUES
@@ -125,9 +227,19 @@ INSERT INTO categories (name, type) VALUES
 INSERT INTO categories (name, type) VALUES
 ('Food & Dining', 'EXPENSE'),
 ('Transportation', 'EXPENSE'),
+('Entertainment', 'EXPENSE'),
+('Utilities', 'EXPENSE'),
+('Rent/Mortgage', 'EXPENSE'),
+('Shopping', 'EXPENSE'),
+('Healthcare', 'EXPENSE'),
+('Personal Care', 'EXPENSE'),
+('Education', 'EXPENSE'),
+('Travel', 'EXPENSE'),
+('Other Expenses', 'EXPENSE');
 ```
 
 ## Related Documents
-- [API Specification]() - Detailed endpoint documentation
-- [Testing Strategy]() - Test architecture and approach
-- [Risk Register & Release Plan]() - Project risks and release timeline
+
+- [API Specification](api-specification-link-placeholder) - Detailed endpoint documentation
+- [Testing Strategy](testing-strategy-link-placeholder) - Test architecture and approach
+- [Risk Register & Release Plan](risk-register-release-plan-link-placeholder) - Project risks and release timeline
