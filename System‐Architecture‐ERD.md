@@ -240,6 +240,6 @@ INSERT INTO categories (name, type) VALUES
 
 ## Related Documents
 
-- [API Specification](api-specification-link-placeholder) - Detailed endpoint documentation
+- [API Specification](https://github.com/dmerc12/Finance-Tracker/wiki/API%E2%80%90Specification) - Detailed endpoint documentation
 - [Testing Strategy](testing-strategy-link-placeholder) - Test architecture and approach
 - [Risk Register & Release Plan](risk-register-release-plan-link-placeholder) - Project risks and release timeline
