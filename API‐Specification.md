@@ -25,7 +25,7 @@ Authorization: Bearer <jwt-token>
 #### Success
 ```json
 {
-    "data": { "data" },
+    "data": { "data placeholder" },
     "message": "Operation successful",
     "timestamp": "2024-01-15T10:30:00Z"
 }
@@ -49,8 +49,26 @@ POST /auth/register
 ```
 
 #### Request:
+```json
+{
+    "email": "user@example.com",
+    "password": "SecurePassword123!",
+    "confirmPassword": "SecurePassword123!"
+}
+```
 
 #### Response (201 Created):
+```json
+{
+    "data": {
+        "id": 1,
+        "email": "user@example.com",
+        "enabled": true,
+        "createdAt": "2024-01-15T10:30:00Z"
+    },
+    "message": "User registered successfully"
+}
+```
 
 ### Login
 ```http
@@ -58,8 +76,26 @@ POST /auth/login
 ```
 
 #### Request:
+```json
+{
+    "email": "user@example.com",
+    "password": "SecurePassword123!"
+}
+```
 
 #### Response (200 OK):
+```json
+{
+    "data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+        "user": {
+            "id": 1,
+            "email": "user@example.com"
+        }
+    },
+    "message": "Login successful"
+}
+```
 
 ### OAuth2 Endpoints
 ```http
@@ -74,9 +110,23 @@ POST /oauth2/callback/google
 GET /accounts
 ```
 
-#### Request:
-
 #### Response (200 OK):
+```json
+{
+    "data": [
+        {
+            "id": 1,
+            "name": "Primary Checking",
+            "type": "CHECKING",
+            "balance": 2500.75,
+            "createdAt": "2024-01-01T00:00:00Z",
+            "updatedAt": "2024-01-15T10:30:00Z"
+        }
+    ],
+    "message": "Accounts retrieved successfully"
+}
+```
+
 
 ### Create Account
 ```http
@@ -84,8 +134,28 @@ POST /accounts
 ```
 
 #### Request:
+```json
+{
+    "name": "Savings Account",
+    "type": "SAVINGS",
+    "initialBalance": 1000.00
+}
+```
 
 #### Response (201 Created):
+```json
+{
+    "data": {
+        "id": 2,
+        "name": "Savings Account",
+        "type": "SAVINGS",
+        "balance": 1000.00,
+        "createdAt": "2024-01-15T10:30:00Z",
+        "updatedAt": "2024-01-15T10:30:00Z"
+    },
+    "message": "Account created successfully"
+}
+```
 
 ## Transaction Endpoints
 
@@ -95,8 +165,40 @@ GET /transactions
 ```
 
 #### Query Parameters:
+- `accountId` (optional) - Filter by account
+- `categoryId` (optional) - Filter by category
+- `page` (optional) - Pagination (default: 0)
+- `size` (optional) - Page size (default 20)
 
 #### Response (200 OK):
+```json
+{
+    "data": {
+        "content": [
+            {
+                "id": 1,
+                "amount": 45.00,
+                "description": "Grocery shopping",
+                "transactionDate": "2024-01-15",
+                "type": "EXPENSE",
+                "account": {
+                    "id": 1,
+                    "name": "Primary Checking"
+                },
+                "category": {
+                    "id": 1,
+                    "name": "Food & Dining"
+
+                }
+            }
+        ],
+        "totalElements": 1,
+        "totalPages": 1,
+        "currentPage": 0
+    },
+    "message": "Transactions retrieved successfully"
+}
+```
 
 ### Create Transaction
 ```http
@@ -104,8 +206,39 @@ POST /transactions
 ```
 
 #### Request:
+```json
+{
+    "amount": 45.50,
+    "description": "Grocery shopping",
+    "transactionDate": "2024-01-15",
+    "type": "EXPENSE",
+    "accountId": 1,
+    "categoryId": 1
+}
+```
 
 #### Response (201 Created):
+```json
+{
+    "data": {
+        "id": 1,
+        "amount": 45.50,
+        "description": "Grocery shopping",
+        "transactionDate": "2024-01-15",
+        "type": "EXPENSE",
+        "account": {
+            "id": 1,
+            "name": "Primary Checking",
+            "newBalance": 2455.25
+        },
+        "category": {
+            "id": 1,
+            "name": "Food & Dining"
+        }
+    },
+    "message": "Transaction created successfully"
+}
+```
 
 ## Category Endpoints (Spring Data REST)
 
@@ -114,9 +247,25 @@ POST /transactions
 GET /categories
 ```
 
-#### Request:
-
 #### Response (200 OK):
+```json
+{
+    "_embedded": {
+        "categories": [
+            {
+                "id": 1,
+                "name": "Food & Dining",
+                "type": "EXPENSE",
+                "createdAt": "2024-01-01T00:00:00Z"
+            }
+        ]
+    },
+    "_links": {
+        "self": { "href": "http://localhost:8080/api/categories" },
+        "profile": { "href": "http://localhost:8080/api/profile/categories" }
+    }
+}
+```
 
 ## Dashboard Endpoints
 
@@ -125,9 +274,41 @@ GET /categories
 GET /dashboard/summary
 ```
 
-#### Request:
-
 #### Response (200 OK):
+```json
+{
+    "data": {
+        "totalBalance": 3500.75,
+        "accounts": [
+            {
+                "id": 1,
+                "name": "Primary Checking",
+                "type": "CHECKING",
+                "balance": 2500.75
+            }
+        ],
+        "recentTransactions": [
+            {
+                "id": 1,
+                "amount": 45.50,
+                "description": "Grocery shopping",
+                "date": "2024-01-15",
+                "type": "EXPENSE",
+                "accountType": "Primary Checking",
+                "categoryName": "Food & Dining"
+            }
+        ],
+        "spendingByCategory": [
+            {
+                "category": "Food & Dining",
+                "amount": 245.50,
+                "percentage": 45
+            }
+        ]
+    },
+    "message": "Dashboard summary retrieved successfully"
+}
+```
 
 ## Error Codes
 |Code  | Description                             |       
@@ -159,7 +340,7 @@ INCOME, EXPENSE
 ## Related Documents
 - [System Architecture & ERD](https://github.com/dmerc12/Finance-Tracker/wiki/System%E2%80%90Architecture%E2%80%90ERD)
 - [Testing Strategy](testing-strategy-link-placeholder) - Test cases for these APIs
-- [Uses Stories](https://github.com/dmerc12/Finance-Tracker/wiki/User%E2%80%90Stories) - Business requirements
+- [User Stories](https://github.com/dmerc12/Finance-Tracker/wiki/User%E2%80%90Stories) - Business requirements
 
 
 
