@@ -157,6 +157,49 @@ gantt
 - Offline functionality
 - Push notifications
 
+## Deployment Strategy
+
+### Platform Selection
+**Backend & Database**: Railway
+- Automatic PostgreSQL provisioning
+- Spring Boot application deployment
+- Environment variable management
+- Automatic scaling
+
+**Frontend**: Cloudflare Pages
+- Global CDN distribution
+- Automatic builds from Git
+- Environment configuration
+- Edge deployment for performance
+
+### Deployment Pipeline
+```mermaid
+graph LR
+    A[Git Push] --> B[CI/CD Pipeline]
+    B --> C[Backend Tests]
+    B --> D[Frontend Tests]
+    C --> E[Railway Deployment]
+    D --> F[Cloudflare Pages Deployment]
+    E --> G[Backend Live]
+    F --> H[Frontend Live]
+```
+
+### Environment Strategy
+| Environment | Purpose | Database | URL |
+|-------------|---------|----------|-----|
+| Development | Local development | Local PostgreSQL | http://localhost:3000 & 8080 |
+| Staging | Pre-production testing | Railway PostgreSQL | https://staging.financetracker.app |
+| Production | Live application | Railway PostgreSQL | https://financetracker.app |
+
+### Deployment Checklist
+- [ ] All tests passing (unit, integration, E2E)
+- [ ] Security scan completed
+- [ ] Performance testing completed
+- [ ] Database migrations tested
+- [ ] Environment variables configured
+- [ ] DNS and SSL configured
+- [ ] Monitoring and logging enabled
+
 ## Security Testing Plan
 
 ### Automated Security Testing
@@ -211,3 +254,4 @@ gantt
 |------------|---------|--------------------------------------------------------------------------------------------------|-----------|
 | 2025-10-14 | 1.0     | Initial risk register with security focus                                                        | Developer |
 | 2025-10-14 | 1.1     | Added post-MVP release plan with user profile, recurring transactions, and multi-tier categories | Developer |
+| 2025-10-14 | 1.2     | Added deployment strategy                                                                        | Developer |
