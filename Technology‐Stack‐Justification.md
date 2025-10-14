@@ -134,7 +134,7 @@ Better JSON support for future features, strong financial data integrity, and ex
 - Sensitive financial operations
 
 ## Development Setup
-- Java 21+ for backend
+- Java 25+ for backend
 - Node.js 22+ for frontend
 - PostgreSQL 18+ for database
 - IDE: Intellij IDEA or VS Code with Redux DevTools extension
