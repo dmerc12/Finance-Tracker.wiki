@@ -21,8 +21,8 @@ A web-based personal finance application that allows users to track spending acr
 ## Project Structure
 - [MVP Scope & Requirements](https://github.com/dmerc12/Finance-Tracker/wiki/MVP%E2%80%90Scope%E2%80%90Requirements)
 - [Technology Stack & Justification](https://github.com/dmerc12/Finance-Tracker/wiki/Technology%E2%80%90Stack%E2%80%90Justification)
-- [User Stories](https://github.com/dmerc12/Finance-Tracker/wiki/User%E2%80%90Stories)
 - [System Design & Architecture](https://github.com/dmerc12/Finance-Tracker/wiki/System%E2%80%90Architecture%E2%80%90ERD)
+- [User Stories](https://github.com/dmerc12/Finance-Tracker/wiki/User%E2%80%90Stories)
 - [API Specification](https://github.com/dmerc12/Finance-Tracker/wiki/API%E2%80%90Specification)
 - [Testing Strategy](https://github.com/dmerc12/Finance-Tracker/wiki/Testing%E2%80%90Strategy)
 - [Definition of Done](https://github.com/dmerc12/Finance-Tracker/wiki/Definition%E2%80%90of%E2%80%90Done)
