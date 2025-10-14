@@ -242,4 +242,4 @@ INSERT INTO categories (name, type) VALUES
 
 - [API Specification](https://github.com/dmerc12/Finance-Tracker/wiki/API%E2%80%90Specification) - Detailed endpoint documentation
 - [Testing Strategy](https://github.com/dmerc12/Finance-Tracker/wiki/Testing%E2%80%90Strategy) - Test architecture and approach
-- [Risk Register & Release Plan](risk-register-release-plan-link-placeholder) - Project risks and release timeline
+- [Risk Register & Release Plan](https://github.com/dmerc12/Finance-Tracker/wiki/Risk%E2%80%90Register%E2%80%90Release%E2%80%90Plan) - Project risks and release timeline
