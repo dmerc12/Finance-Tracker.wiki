@@ -116,22 +116,9 @@ Better JSON support for future features, strong financial data integrity, and ex
 - **Spring Security OAuth2** (authentication)
 - **Spring Data JPA** (database access)
 - **Lombok** (reduce boilerplate code - getters/setters/constructors)
-- **Spring Data REST** (for read-only/search operations only)
 - **Spring Boot Starter Web** (REST API)
 - **JJWT** (JWT token handling)
 - **Testcontainers** (for production-realistic integration testing)
-
-### Spring Data Rest Strategy:
-**Use for:**
-- GET operations (transaction lists, account lists)
-- Search and filter endpoints
-- Non-sensitive data retrieval
-
-**Custom Controllers for:**
-- POST/PUT/DELETE operations
-- Financial calculations (balance updates)
-- User registration and authentication
-- Sensitive financial operations
 
 ## Development Setup
 - Java 25+ for backend
