@@ -250,7 +250,7 @@ GET /categories
 #### Response (200 OK):
 ```json
 {
-    "_embedded": {
+    "data": {
         "categories": [
             {
                 "id": 1,
@@ -259,10 +259,6 @@ GET /categories
                 "createdAt": "2024-01-01T00:00:00Z"
             }
         ]
-    },
-    "_links": {
-        "self": { "href": "http://localhost:8080/api/categories" },
-        "profile": { "href": "http://localhost:8080/api/profile/categories" }
     }
 }
 ```
