@@ -240,7 +240,7 @@ POST /transactions
 }
 ```
 
-## Category Endpoints (Spring Data REST)
+## Category Endpoints
 
 ### List Categories
 ```http
@@ -337,6 +337,3 @@ INCOME, EXPENSE
 - [System Architecture & ERD](https://github.com/dmerc12/Finance-Tracker/wiki/System%E2%80%90Architecture%E2%80%90ERD)
 - [Testing Strategy](https://github.com/dmerc12/Finance-Tracker/wiki/Testing%E2%80%90Strategy) - Test cases for these APIs
 - [User Stories](https://github.com/dmerc12/Finance-Tracker/wiki/User%E2%80%90Stories) - Business requirements
-
-
-
