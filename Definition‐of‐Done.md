@@ -9,7 +9,7 @@ A task is only considered complete when all relevant criteria are met.
 ### For All Tasks
 - [ ] **Code Complete**
   - [ ] Code is written and functional
-  - [ ] Follows project [coding standards]() and patterns
+  - [ ] Follows project [coding standards](https://github.com/dmerc12/Finance-Tracker/wiki/Coding%E2%80%90Standards) and patterns
   - [ ] No known bugs or issues
 
 - [ ] **Testing Complete**
@@ -92,5 +92,5 @@ A task is only considered complete when all relevant criteria are met.
 
 ## Related Documents
 - [Testing Strategy](https://github.com/dmerc12/Finance-Tracker/wiki/Testing%E2%80%90Strategy)
-- [Coding Standards]()
+- [Coding Standards](https://github.com/dmerc12/Finance-Tracker/wiki/Coding%E2%80%90Standards)
 - [API Specification](https://github.com/dmerc12/Finance-Tracker/wiki/API%E2%80%90Specification)
