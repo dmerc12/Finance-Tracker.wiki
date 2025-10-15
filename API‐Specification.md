@@ -66,7 +66,8 @@ POST /auth/register
         "enabled": true,
         "createdAt": "2024-01-15T10:30:00Z"
     },
-    "message": "User registered successfully"
+    "message": "User registered successfully",
+    "timestamp": "2024-01-15T10:30:00Z"
 }
 ```
 
@@ -93,7 +94,8 @@ POST /auth/login
             "email": "user@example.com"
         }
     },
-    "message": "Login successful"
+    "message": "Login successful",
+    "timestamp": "2024-01-15T10:30:00Z"
 }
 ```
 
@@ -123,7 +125,8 @@ GET /accounts
             "updatedAt": "2024-01-15T10:30:00Z"
         }
     ],
-    "message": "Accounts retrieved successfully"
+    "message": "Accounts retrieved successfully",
+    "timestamp": "2024-01-15T10:30:00Z"
 }
 ```
 
@@ -153,7 +156,8 @@ POST /accounts
         "createdAt": "2024-01-15T10:30:00Z",
         "updatedAt": "2024-01-15T10:30:00Z"
     },
-    "message": "Account created successfully"
+    "message": "Account created successfully",
+    "timestamp": "2024-01-15T10:30:00Z"
 }
 ```
 
@@ -196,7 +200,8 @@ GET /transactions
         "totalPages": 1,
         "currentPage": 0
     },
-    "message": "Transactions retrieved successfully"
+    "message": "Transactions retrieved successfully",
+    "timestamp": "2024-01-15T10:30:00Z"
 }
 ```
 
@@ -236,7 +241,8 @@ POST /transactions
             "name": "Food & Dining"
         }
     },
-    "message": "Transaction created successfully"
+    "message": "Transaction created successfully",
+    "timestamp": "2024-01-15T10:30:00Z"
 }
 ```
 
@@ -247,19 +253,29 @@ POST /transactions
 GET /categories
 ```
 
+#### Query Parameter:
+- `page` (optional) - Pagination (default: 0)
+- `size` (optional) - Page size (default: 20)
+- `sort` (optional) - Sort by field (default: name,asc)
+
 #### Response (200 OK):
 ```json
 {
     "data": {
-        "categories": [
+        "content": [
             {
                 "id": 1,
                 "name": "Food & Dining",
                 "type": "EXPENSE",
                 "createdAt": "2024-01-01T00:00:00Z"
             }
-        ]
-    }
+        ],
+        "totalElements": 15,
+        "totalPages": 1,
+        "currentPage": 0
+    },
+    "message": "Categories retrieved successfully",
+    "timestamp": "2024-01-15T10:30:00Z"
 }
 ```
 
@@ -302,7 +318,8 @@ GET /dashboard/summary
             }
         ]
     },
-    "message": "Dashboard summary retrieved successfully"
+    "message": "Dashboard summary retrieved successfully",
+    "timestamp": "2024-01-15T10:30:00Z"
 }
 ```
 
