@@ -238,6 +238,40 @@ INSERT INTO categories (name, type) VALUES
 ('Other Expenses', 'EXPENSE');
 ```
 
+## UI/UX Architecture
+
+### Design System Implementation
+```mermaid
+graph TB
+    subgraph DesignLayer
+        A[Figma Design System]
+        B[Design Tokens]
+        C[Component Library]
+    end
+
+    subgraph DevelopmentLayer
+        D[React Components]
+        E[Styled System]
+        F[Design Token Mapping]
+    end
+
+    A -->|Design Tokens| B
+    B -->|Components| C
+    C -->|Implementation Guide| D
+    D -->|Token Usage| E
+    E -->|CSS Variables| F
+```
+
+### Design-Development Handoff
+- **Design Tokens:** Colors, typography, spacing in Figma variables
+- **Component Library:** Reusable UI patterns for consistent implementation
+- **Responsive Patterns:** Mobile-first design system with breakpoint guidance
+
+### Finance-Specific Components
+- Transaction items with income/expense coloring
+- Balance summary cards and account displays
+- Category tagging system with color coding
+
 ## Related Documents
 
 - [API Specification](https://github.com/dmerc12/Finance-Tracker/wiki/API%E2%80%90Specification) - Detailed endpoint documentation
