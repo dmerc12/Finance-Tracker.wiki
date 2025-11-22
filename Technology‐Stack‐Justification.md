@@ -110,7 +110,7 @@ Better JSON support for future features, strong financial data integrity, and ex
 - **React-Redux** (React bindings for Redux)
 - **Axios** (HTTP client)
 - **Chart.js** or **Recharts** (dashboard charts)
-- **Material-UI** or **Ant Design** (component library)
+- **Bootstrap 5** (design system & component library)
 
 ### Backend Libraries & Approach:
 - **Spring Security OAuth2** (authentication)
@@ -126,3 +126,23 @@ Better JSON support for future features, strong financial data integrity, and ex
 - PostgreSQL 18+ for database
 - IDE: Intellij IDEA or VS Code with Redux DevTools extension
 - Lombok plugin required for IDE
+
+## Design System & UI Framework
+
+### Framework: Bootstrap 5 Design System
+- **Source:** [Bootstrap 5 Design System (Figma Community)](https://www.figma.com/community/file/1044316192441037087)
+- **Decision:** Leverage established design system for consistency and velocity
+
+### Key Design Tokens
+- **Primary:** `#2563eb` (main actions, navigation)
+- **Success:** `#10b981` (income, positive amounts)
+- **Danger:** `ef4444` (expenses, negative amounts)
+- **Typography:** Inter font family with hierarchical scale
+
+### Status
+- ✅ Design system published in Figma
+- ✅ Comprehensive component library
+- ✅ Responsive grid and spacing system
+
+### Access
+- **Figma Design System:** [Figma project design system](https://www.figma.com/design/m5S1m9HKdWFguLa6AyyAUh/Bootstrap?node-id=0-1&p=f&t=X93VREURiWkw1Xd6-0)
