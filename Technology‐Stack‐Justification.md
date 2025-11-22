@@ -136,7 +136,7 @@ Better JSON support for future features, strong financial data integrity, and ex
 ### Key Design Tokens
 - **Primary:** `#2563eb` (main actions, navigation)
 - **Success:** `#10b981` (income, positive amounts)
-- **Danger:** `ef4444` (expenses, negative amounts)
+- **Danger:** `#ef4444` (expenses, negative amounts)
 - **Typography:** Inter font family with hierarchical scale
 
 ### Status
