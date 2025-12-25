@@ -18,6 +18,11 @@ A web-based personal finance application that allows users to track spending acr
 - **Database:** PostgreSQL or MySQL
 - **Authentication:** OAuth, JWT, or Session-based
 
+## Design & Prototype
+- **Figma Design File:** [Figma Mockups](https://www.figma.com/design/0hrLjbyvJxnPjiXWu7Qacf/Mockups?node-id=0-1&t=oYtXgY81LyL215dn-1)
+- **Interactive Prototype:** [Interactive Prototype](https://relink-stung-30224069.figma.site)
+- **Current Status:** Authentication flow complete (login/register/404), dashboard in progress
+
 ## Project Structure
 - [MVP Scope & Requirements](https://github.com/dmerc12/Finance-Tracker/wiki/MVP%E2%80%90Scope%E2%80%90Requirements)
 - [Technology Stack & Justification](https://github.com/dmerc12/Finance-Tracker/wiki/Technology%E2%80%90Stack%E2%80%90Justification)
@@ -28,6 +33,7 @@ A web-based personal finance application that allows users to track spending acr
 - [Definition of Done](https://github.com/dmerc12/Finance-Tracker/wiki/Definition%E2%80%90of%E2%80%90Done)
 - [Risk Register & Release Plan](https://github.com/dmerc12/Finance-Tracker/wiki/Risk%E2%80%90Register%E2%80%90Release%E2%80%90Plan)
 - [Development Environment Setup Guide](https://github.com/dmerc12/Finance-Tracker/wiki/Development%E2%80%90Environment%E2%80%90Setup%E2%80%90Guide)
+- [Design Assets](https://github.com/dmerc12/Finance-Tracker/wiki/Design%E2%80%90Assets)
 
 ## Team & Contact
 - Solo developer project for portfolio and personal use
