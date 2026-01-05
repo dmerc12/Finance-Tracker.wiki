@@ -21,7 +21,10 @@ A web-based personal finance application that allows users to track spending acr
 ## Design & Prototype
 - **Figma Design File:** [Figma Mockups](https://www.figma.com/design/0hrLjbyvJxnPjiXWu7Qacf/Mockups?node-id=0-1&t=oYtXgY81LyL215dn-1)
 - **Interactive Prototype:** [Interactive Prototype](https://relink-stung-30224069.figma.site)
-- **Current Status:** Authentication flow complete (login/register/404), dashboard in progress
+- **Current Status:** 
+    - Authentication flow complete (login/register/404)
+    - Dashboard & Side Navigation complete
+    - Account Management in progress
 
 ## Project Structure
 - [MVP Scope & Requirements](https://github.com/dmerc12/Finance-Tracker/wiki/MVP%E2%80%90Scope%E2%80%90Requirements)
