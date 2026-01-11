@@ -152,7 +152,7 @@ Better JSON support for future features, strong financial data integrity, and ex
     - ✅ Account Management complete
     - Transaction Management in progress
     - Settings planned
-    - Profile planned
+    - Profile Management planned
     - Analytics planned
 
 ### Access
