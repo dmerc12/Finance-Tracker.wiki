@@ -7,9 +7,11 @@
 ## Status
 - ✅ **Authentication: Login, Register, 404 pages
 - ✅ **Dashboard & Navigation:** Main dashboard with sidebar navigation, financial overview, responsive designs
-- 🔄 **Account Management** (in progress)
-- 📋 **Transaction Management** (up next)
-- ⚙️ **Category & Settings** (planned)
+- 🔄 **Account Management:** Account list, details, CRUD operations, modals, responsive designs
+- 🔄 **Transaction Management** (in progress)
+- ⚙️ **Settings** (up next)
+- 👤 **Profile Management** (planned)
+- 📊 **Analytics** (planned)
 
 ## Dashboard Features Implemented
 - **Main Layout:** Responsive dashboard with collapsible sidebar
@@ -19,6 +21,16 @@
 - **Empty States:** Designs for new users
 - **Loading States:** Skeleton loaders for data
 - **Responsive:** Mobile (collapsed), tablet, desktop layouts
+
+## Account Management Features Implemented
+- **Account List View:** Table/list of accounts with balances, types, and quick actions
+- **Account Details Page:** Detailed view with recent transactions and account information
+- **Create/Edit Account Modals:** Form with validation for adding/editing accounts
+- **Delete/Archive/Restore Flows:** Confirmation modals for account lifecycle operations
+- **Transfer Modal:** Interface for transferring funds between accounts
+- **Empty States:** Designs for when no accounts exist
+- **Account Types:** Checking, Savings, Credit Card, Investment components
+- **Responsive Design:** Mobile-friendly table and modal layouts
 
 ## Notes
 - MVP uses email/password authentication only
