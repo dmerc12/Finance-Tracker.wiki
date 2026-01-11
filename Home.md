@@ -24,7 +24,8 @@ A web-based personal finance application that allows users to track spending acr
 - **Current Status:** 
     - Authentication flow complete (login/register/404)
     - Dashboard & Side Navigation complete
-    - Account Management in progress
+    - Account Management complete
+    - Transaction Management in progress
 
 ## Project Structure
 - [MVP Scope & Requirements](https://github.com/dmerc12/Finance-Tracker/wiki/MVP%E2%80%90Scope%E2%80%90Requirements)
