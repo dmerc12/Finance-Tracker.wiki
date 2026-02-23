@@ -10,8 +10,7 @@
 - ✅ **Account Management:** Account list, details, CRUD operations, modals, responsive designs
 - ✅ **Transaction Management** Full CRUD, filtering, search, bulk actions
 - 🔄 **Settings Management** (in progress)
-- 👤 **Profile Management** (up next)
-- 📊 **Analytics & Reports** (planned)
+- 📊 **Analytics & Reports** (up next)
 - 📋 **Category Management** (future enhancement)
 
 ## Dashboard Features Implemented
