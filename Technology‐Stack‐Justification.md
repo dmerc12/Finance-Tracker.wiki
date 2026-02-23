@@ -150,8 +150,8 @@ Better JSON support for future features, strong financial data integrity, and ex
     - ✅ Authentication flow complete 
     - ✅ Dashboard complete
     - ✅ Account Management complete
-    - Transaction Management in progress
-    - Settings planned
+    - ✅ Transaction Management complete
+    - Settings in progress
     - Profile Management planned
     - Analytics planned
 
