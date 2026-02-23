@@ -151,8 +151,8 @@ Better JSON support for future features, strong financial data integrity, and ex
     - ✅ Dashboard complete
     - ✅ Account Management complete
     - ✅ Transaction Management complete
-    - Settings in progress
-    - Analytics up next
+    - ✅ Settings complete
+    - Analytics in progress
 
 ### Access
 - **Figma Design System:** [Figma project design system](https://www.figma.com/design/m5S1m9HKdWFguLa6AyyAUh/Bootstrap?node-id=0-1&p=f&t=X93VREURiWkw1Xd6-0)
