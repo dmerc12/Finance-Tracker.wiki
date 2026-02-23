@@ -26,7 +26,8 @@ A web-based personal finance application that allows users to track spending acr
     - Dashboard & Side Navigation complete
     - Account Management complete
     - Transaction Management complete
-    - Settings in progress
+    - Settings complete
+    - Analytics & Reports in progress
 
 ## Project Structure
 - [MVP Scope & Requirements](https://github.com/dmerc12/Finance-Tracker/wiki/MVP%E2%80%90Scope%E2%80%90Requirements)
