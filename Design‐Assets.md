@@ -68,6 +68,29 @@
 - **Loading States:** Skeleton screens and spinners while data loads
 - **Responsive Design:** Charts adapt to mobile, tablet, and desktop layouts
 
+## User Flows
+The interactive prototype demonstrates all key user journeys. You can explore these flows directly in the [Interactive Prototype](). Demo credentials are available within the prototype.
+
+### Documented Flows
+- **Registration to First Transaction:**
+    `Sign up → Log In → Dashboard → Add Transaction`
+    Includes form validation and success states.
+- **Dashboard to Transaction Creation:**
+    From dashboard summary cards or navigation, create a new income or expense transaction.
+- **Account Management:**
+    - View accounts list → View account details → Edit account → Delete account (with confirmation)
+    - Transfer funds between accounts
+- **Transaction Filtering & Search:**
+    Use filter panel by date range, category, account, and type; search by description; sort by date/amount.
+- **Mobile Navigation & Interactions:**
+    Collapsible sidebar, bottom sheet modals, touch-friendly form controls.
+- **Error Handling & Recovery:**
+    - 404 page with navigation back to login/dashboard
+    - Form validation errors (e.g., mismatched passwords, required fields)
+    - Confirmation dialogs for destructive actions (delete, clear data)
+
+These flows are implemented consistently across mobile, tablet, and desktop breakpoints.
+
 ## Notes
 - MVP uses email/password authentication only
 - OAuth can be added as future enhancement
