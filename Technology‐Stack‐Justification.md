@@ -146,13 +146,18 @@ Better JSON support for future features, strong financial data integrity, and ex
 
 ### Design Implementation
 - **Figma File:** [Figma Mockups](https://www.figma.com/design/0hrLjbyvJxnPjiXWu7Qacf/Mockups?node-id=0-1&t=oYtXgY81LyL215dn-1) - All mockups
-- **Current:** 
+- **Completed:** 
     - ✅ Authentication flow complete 
     - ✅ Dashboard complete
     - ✅ Account Management complete
     - ✅ Transaction Management complete
     - ✅ Settings complete
-    - Analytics in progress
+    - ✅ Analytics complete
+- **Planned Post-MVP:**
+    - 📋 Custom Category Management
+    - 💰 Budget Management
+    - 🔁 Recurring Transactions
+    - 🔐 OAuth Integration
 
 ### Access
 - **Figma Design System:** [Figma project design system](https://www.figma.com/design/m5S1m9HKdWFguLa6AyyAUh/Bootstrap?node-id=0-1&p=f&t=X93VREURiWkw1Xd6-0)
