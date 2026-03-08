@@ -4,14 +4,19 @@
 - **Main Design File:** [Figma Mockups](https://www.figma.com/design/0hrLjbyvJxnPjiXWu7Qacf/Mockups?node-id=0-1&t=oYtXgY81LyL215dn-1) - Contains all designs
 - **Prototype:** [Interactive Prototype](https://relink-stung-30224069.figma.site) - Interactive user flows
 
-## Status
+## Completed MVP Features
 - ✅ **Authentication:** Login, Register, 404 pages
 - ✅ **Dashboard & Navigation:** Main dashboard with sidebar navigation, financial overview, responsive designs
 - ✅ **Account Management:** Account list, details, CRUD operations, modals, responsive designs
 - ✅ **Transaction Management** Full CRUD, filtering, search, bulk actions
-- ✅ **Settings Management** (in progress)
-- 🔄 **Analytics & Reports** (up next)
-- 📋 **Category Management** (future enhancement)
+- ✅ **Settings Management** Profile, preferences, security, data export
+- ✅ **Analytics & Reports** Dashboards, trends, category breakdown, exports
+
+## Future Enhancements (Post-MVP)
+- 📋 **Custom Category Management** - Create and manage custom spending categories
+- 💰 **Budget Management** - Set and track monthly budgets
+- 🔁 **Recurring Transactions** - Automate regular income/expenses
+- 🔐 **OAuth Integration** - Sign in with Google, etc.
 
 ## Dashboard Features Implemented
 - **Main Layout:** Responsive dashboard with collapsible sidebar
@@ -51,6 +56,17 @@
 - **Data Section:** Export transactions (CSV) button with confirmation, clear data options with confirmation modals
 - **Loading States:** Skeleton loaders and saving indicators for all actions
 - **Responsive Design:** Mobile-friendly navigation and form layouts
+
+## Analytics & Reports Features Implemented
+- **Analytics Dashboard:** Key metrics (total income, expenses, net, savings rate) with summary cards
+- **Spending Trends:** Line charts showing spending over time with monthly/quarter/year toggles
+- **Category Breakdown:** Pie/bar charts visualizing expenses by category with hover details
+- **Income vs Expense:** Side-by-side comparison charts for selected period
+- **Date Range Picker:** Custom range selection with quick presets (Last 7 days, This Month, Last Month, This Year)
+- **Reports Export:** Dropdown with PDF/CSV options
+- **Empty States:** Friendly illustrations and messages when no data is available
+- **Loading States:** Skeleton screens and spinners while data loads
+- **Responsive Design:** Charts adapt to mobile, tablet, and desktop layouts
 
 ## Notes
 - MVP uses email/password authentication only
