@@ -28,10 +28,11 @@ A web-based personal finance application that allows users to track spending acr
     - Transaction Management complete
     - Settings complete
     - Analytics & Reports complete
-    - Custom Category Management planned post-MVP
-    - Recurring Transactions planned post-MVP
-    - OAuth integration planned post-MVP
-    - Budget Management planned post-MVP
+- **Planned Post-MVP:**
+    - Custom Category Management
+    - Budget Management
+    - Recurring Transactions
+    - OAuth integration
 
 ## Project Structure
 - [MVP Scope & Requirements](https://github.com/dmerc12/Finance-Tracker/wiki/MVP%E2%80%90Scope%E2%80%90Requirements)
