@@ -250,8 +250,9 @@ graph LR
 - [System Architecture & ERD](https://github.com/dmerc12/Finance-Tracker/wiki/System%E2%80%90Architecture%E2%80%90ERD)
 
 ## Change Log
-| Date       | Version | Changes                                                                                          | Owner     |
-|------------|---------|--------------------------------------------------------------------------------------------------|-----------|
-| 2025-10-14 | 1.0     | Initial risk register with security focus                                                        | Developer |
-| 2025-10-14 | 1.1     | Added post-MVP release plan with user profile, recurring transactions, and multi-tier categories | Developer |
-| 2025-10-14 | 1.2     | Added deployment strategy                                                                        | Developer |
+| Date       | Version | Changes                                                                                        | Owner     |
+|------------|---------|------------------------------------------------------------------------------------------------|-----------|
+| 2025-10-14 | 1.0     | Initial risk register with security focus                                                      | Developer |
+| 2025-10-14 | 1.1     | Add post-MVP release plan with user profile, recurring transactions, and multi-tier categories | Developer |
+| 2025-10-14 | 1.2     | Add deployment strategy                                                                        | Developer |
+| 2026-03-16 | 1.3     | Downgraded Java version from 25 to 21 due to Maven compiler compatibility                      | Developer |
