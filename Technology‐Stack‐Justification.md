@@ -121,7 +121,7 @@ Better JSON support for future features, strong financial data integrity, and ex
 - **Testcontainers** (for production-realistic integration testing)
 
 ## Development Setup
-- Java 25+ for backend
+- Java 21+ for backend
 - Node.js 22+ for frontend
 - PostgreSQL 18+ for database
 - IDE: Intellij IDEA or VS Code with Redux DevTools extension
