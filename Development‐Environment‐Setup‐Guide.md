@@ -3,7 +3,7 @@
 ## Prerequisites
 
 ### Required Software
-- **Java 25** - [Download Java JDK 25](https://www.oracle.com/java/technologies/downloads/#java25)
+- **Java 21** - [Download Java JDK 21](https://www.oracle.com/java/technologies/downloads/#java21)
 - **Node.js 22** - [Download Node.js 22](https://nodejs.org/en/download)
 - **PostgreSQL 18** - [Download PostgreSQL](https://www.postgresql.org/download/)
 - **Git** - [Download Git](https://git-scm.com/downloads)
