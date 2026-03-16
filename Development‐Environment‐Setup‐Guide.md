@@ -164,7 +164,7 @@ No additional setup required - Testcontainers will automatically manage PostgreS
 
 ### IntelliJ IDEA Setup
 1. **Import Project:** File → New → Project from Existing Sources → Select `pom.xml`
-2. **Configure SDK:** Project Structure → Project → Set SDK to Java 25
+2. **Configure SDK:** Project Structure → Project → Set SDK to Java 21
 3. **Enable Lombok:** Settings → Build → Compiler → Annotation Processors → Enable
 4. **Run Configurations:**
 - **Backend:** Spring Boot → Main class: `com.financetracker.FinanceTrackerApplication`
