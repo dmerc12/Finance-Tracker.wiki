@@ -95,5 +95,5 @@ These flows are implemented consistently across mobile, tablet, and desktop brea
 - MVP uses email/password authentication only
 - OAuth can be added as future enhancement
 - Single Figma file for all designs
-- Bootstrap 5 design system with finance theme
+- Tailwind CSS design system with custom theme tokens - all components are built with Tailwind utility classes and custom CSS variables in `theme.css`
 - Demo credentials available in prototype
