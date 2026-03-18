@@ -110,7 +110,7 @@ Better JSON support for future features, strong financial data integrity, and ex
 - **React-Redux** (React bindings for Redux)
 - **Axios** (HTTP client)
 - **Chart.js** or **Recharts** (dashboard charts)
-- **Bootstrap 5** (design system & component library)
+- **Tailwind CSS** (utility-first styling framework) - replaces Bootstrap 5
 
 ### Backend Libraries & Approach:
 - **Spring Security OAuth2** (authentication)
@@ -129,20 +129,25 @@ Better JSON support for future features, strong financial data integrity, and ex
 
 ## Design System & UI Framework
 
-### Framework: Bootstrap 5 Design System
-- **Source:** [Bootstrap 5 Design System (Figma Community)](https://www.figma.com/community/file/1044316192441037087)
-- **Decision:** Leverage established design system for consistency and velocity
-
-### Key Design Tokens
-- **Primary:** `#2563eb` (main actions, navigation)
-- **Success:** `#10b981` (income, positive amounts)
-- **Danger:** `#ef4444` (expenses, negative amounts)
-- **Typography:** Inter font family with hierarchical scale
+### Framework: Tailwind CSS
+- **Source:** [Official Tailwind CSS Styles (Figma Community)](https://www.figma.com/community/file/958383439532195363)
+- **Decision:** Adopted Tailwind to match the Figma prototype exactly, reducing manual conversion and ensuring pixel-perfect implementation.
+- **Key Design Tokens:** (defined as CSS custom properties in theme.css)
+    - **Primary:** `#030213` (main actions, navigation)
+    - **Success:** `#10b981` (income, positive amounts)
+    - **Danger:** `#d4183d` (expenses, negative amounts)
+    - **Background:** `#ffffff` (light), `oklch(0.145 0 0)` (dark)
+    - **Foreground:** `oklch(0.145 0 0)` (light), `oklch(0.985 0 0)` (dark)
+    - **Muted:** `#ececf0`
+    - **Border:** `rgba(0, 0, 0, 0.1)`
+    - **Radius:** `0.625rem` (base), with variants for smaller/larger radii
+    - **Font Family:** Inter (with fallback), hierarchical scale defined in `theme.css`
+    - **Full token set:** see `theme.css` in the repository
 
 ### Status
-- ✅ Design system published in Figma
-- ✅ Comprehensive component library
-- ✅ Responsive grid and spacing system
+- ✅ Tailwind configured with Vite plugin
+- ✅ Dark mode support via `.dark` class
+- ✅ Custom theme variables integrated
 
 ### Design Implementation
 - **Figma File:** [Figma Mockups](https://www.figma.com/design/0hrLjbyvJxnPjiXWu7Qacf/Mockups?node-id=0-1&t=oYtXgY81LyL215dn-1) - All mockups
