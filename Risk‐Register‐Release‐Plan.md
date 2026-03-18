@@ -256,3 +256,5 @@ graph LR
 | 2025-10-14 | 1.1     | Add post-MVP release plan with user profile, recurring transactions, and multi-tier categories | Developer |
 | 2025-10-14 | 1.2     | Add deployment strategy                                                                        | Developer |
 | 2026-03-16 | 1.3     | Downgraded Java version from 25 to 21 due to Maven compiler compatibility                      | Developer |
+| 2026-03-18 | 1.4     | Switched frontend styling from Bootstrap to Tailwind CSS to align with Figma prototype and improve development velocity | Developer |
+
